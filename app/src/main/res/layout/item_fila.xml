@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/fila_frame"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="@dimen/activity_margin"
+    android:paddingTop="@dimen/normal_margin"
+    android:paddingEnd="@dimen/activity_margin"
+    android:paddingBottom="@dimen/normal_margin">
+
+    <FrameLayout
+        android:id="@+id/fila_avatar"
+        android:layout_width="@dimen/list_avatar_size"
+        android:layout_height="@dimen/list_avatar_size"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/fila_avatar_fondo"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:importantForAccessibility="no"
+            android:src="@drawable/circulo" />
+
+        <TextView
+            android:id="@+id/fila_avatar_texto"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:textSize="@dimen/bigger_text_size"
+            android:textStyle="bold"
+            tools:text="L" />
+
+        <ImageView
+            android:id="@+id/fila_avatar_icono"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:importantForAccessibility="no"
+            android:padding="@dimen/medium_margin"
+            android:visibility="gone" />
+
+    </FrameLayout>
+
+    <org.fossify.commons.views.MyTextView
+        android:id="@+id/fila_titulo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/activity_margin"
+        android:layout_marginEnd="@dimen/medium_margin"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textSize="@dimen/bigger_text_size"
+        app:layout_constraintBottom_toTopOf="@+id/fila_subtitulo"
+        app:layout_constraintEnd_toStartOf="@+id/fila_derecha"
+        app:layout_constraintStart_toEndOf="@+id/fila_avatar"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed"
+        tools:text="Lunes" />
+
+    <org.fossify.commons.views.MyTextView
+        android:id="@+id/fila_subtitulo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:alpha="0.8"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:textSize="@dimen/smaller_text_size"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/fila_titulo"
+        app:layout_constraintStart_toStartOf="@+id/fila_titulo"
+        app:layout_constraintTop_toBottomOf="@+id/fila_titulo"
+        tools:text="Laborable · 9:00 silencio" />
+
+    <org.fossify.commons.views.MyTextView
+        android:id="@+id/fila_derecha"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:alpha="0.8"
+        android:gravity="end"
+        android:maxLines="2"
+        android:textSize="@dimen/smaller_text_size"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="3 días" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

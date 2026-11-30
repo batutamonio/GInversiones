@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GInversiones</string>
+    <string name="app_launcher_name">GInversiones</string>
+
+    <!-- Pestañas -->
+    <string-array name="pestanas">
+        <item>Resumen</item>
+        <item>Inversiones</item>
+        <item>Movimientos</item>
+        <item>Renta</item>
+    </string-array>
+    <string name="buscar_en">Buscar en %s</string>
+
+    <!-- Tipos (en el orden de las constantes TIPO_*) -->
+    <string-array name="tipos_inversion">
+        <item>Acciones</item>
+        <item>ETF</item>
+        <item>Fondos</item>
+        <item>Cripto</item>
+        <item>Depósitos</item>
+        <item>Planes de pensiones</item>
+        <item>Otros</item>
+    </string-array>
+
+    <!-- Operaciones (en el orden de las constantes OP_*) -->
+    <string-array name="tipos_operacion">
+        <item>Compra</item>
+        <item>Venta</item>
+        <item>Dividendo</item>
+        <item>Traspaso</item>
+        <item>Split</item>
+        <item>Interés</item>
+        <item>Aportación</item>
+        <item>Reembolso</item>
+    </string-array>
+
+    <string-array name="agrupar">
+        <item>Tipo</item>
+        <item>Entidad</item>
+        <item>Moneda</item>
+    </string-array>
+    <string-array name="repartir">
+        <item>Por tipo</item>
+        <item>Por entidad</item>
+        <item>Por moneda</item>
+    </string-array>
+    <string-array name="filtros_movimientos">
+        <item>Todos</item>
+        <item>Compras</item>
+        <item>Ventas</item>
+        <item>Dividendos e intereses</item>
+        <item>Traspasos</item>
+    </string-array>
+
+    <string-array name="meses_largos">
+        <item>Enero</item>
+        <item>Febrero</item>
+        <item>Marzo</item>
+        <item>Abril</item>
+        <item>Mayo</item>
+        <item>Junio</item>
+        <item>Julio</item>
+        <item>Agosto</item>
+        <item>Septiembre</item>
+        <item>Octubre</item>
+        <item>Noviembre</item>
+        <item>Diciembre</item>
+    </string-array>
+
+    <!-- Unidades -->
+    <string name="uds_participaciones">part.</string>
+    <string name="uds_titulos">títulos</string>
+    <string name="uds_cripto">uds.</string>
+
+    <!-- Resumen -->
+    <string name="valor_total">Valor total</string>
+    <string name="aportado">Aportado</string>
+    <string name="reparto">Reparto</string>
+    <plurals name="hay_problemas">
+        <item quantity="one">Hay %d operación que vende más de lo que había ese día. Revísala en Movimientos.</item>
+        <item quantity="other">Hay %d operaciones que venden más de lo que había ese día. Revísalas en Movimientos.</item>
+    </plurals>
+
+    <!-- Inversiones -->
+    <string name="sin_inversiones">Todavía no hay inversiones</string>
+    <string name="sin_inversiones_abiertas">Todas las inversiones están cerradas</string>
+    <string name="anadir_inversion">Añadir una inversión</string>
+    <string name="nueva_inversion">Nueva inversión</string>
+    <string name="editar_inversion">Editar inversión</string>
+    <string name="sin_entidad">Sin entidad</string>
+    <string name="cerradas">Cerradas</string>
+    <string name="revisar_operaciones">Revisa las operaciones</string>
+    <string name="inversion_guardada">Inversión guardada</string>
+    <string name="inversion_borrada">Inversión borrada</string>
+    <string name="nombre">Nombre</string>
+    <string name="tipo">Tipo</string>
+    <string name="entidad">Entidad</string>
+    <string name="nueva_entidad">Nueva entidad</string>
+    <string name="moneda">Moneda (EUR, USD…)</string>
+    <string name="isin">ISIN</string>
+    <string name="ticker">Ticker</string>
+    <string name="notas">Notas</string>
+    <string name="ayuda_isin">El ISIN y el ticker servirán para descargar el precio automáticamente. De momento el precio se pone a mano desde el detalle de la inversión.</string>
+    <string name="error_falta_nombre">Falta el nombre</string>
+    <string name="error_nombre_vacio">Escribe un nombre</string>
+    <string name="error_moneda">La moneda son tres letras, como EUR o USD</string>
+    <string name="error_isin">El ISIN tiene 12 caracteres: dos letras, nueve letras o cifras y una cifra (por ejemplo, IE00B03HD191)</string>
+    <string name="error_cambiar_moneda">No se puede cambiar la moneda de una inversión que ya tiene operaciones</string>
+    <string name="error_cambiar_tipo">Con ese tipo no caben las operaciones que ya tiene esta inversión</string>
+
+    <!-- Detalle -->
+    <string name="valor_actual">Valor actual</string>
+    <string name="inversion_cerrada">Inversión cerrada</string>
+    <string name="cantidad">Cantidad</string>
+    <string name="importe_invertido">Importe invertido</string>
+    <string name="precio_etiqueta">Precio</string>
+    <string name="datos">Datos</string>
+    <string name="operaciones">Operaciones</string>
+    <string name="sin_operaciones">Todavía no hay operaciones. Añade la primera con el botón +.</string>
+    <string name="lotes_fifo">Lotes vivos (FIFO)</string>
+    <string name="de_traspaso">viene de un traspaso, con su fecha y coste originales</string>
+    <string name="entrante">entrante</string>
+    <string name="sin_precio">Sin precio: se valora por lo aportado</string>
+    <string name="de_la_operacion">de la operación del %s</string>
+    <string name="cambio_x">cambio %s</string>
+    <string name="poner_precio">Poner precio</string>
+    <string name="editar">Editar</string>
+    <string name="borrar">Borrar</string>
+    <string name="precio_por">Precio por %1$s (%2$s)</string>
+    <string name="valor_actual_en">Valor actual (%s)</string>
+    <string name="cambio_a_euros">Cambio: euros por 1 %s</string>
+    <string name="precio_guardado">Precio guardado</string>
+    <string name="problema_detalle">El %1$s se vende o se traspasa más de lo que había: faltan %2$s. Corrige esa operación o las anteriores.</string>
+    <string name="borrar_inversion_mensaje">¿Borrar «%s» con todas sus operaciones?</string>
+    <string name="borrar_inversion_traspasos">También se borrarán sus traspasos con otros fondos, y esos fondos cambiarán.</string>
+
+    <!-- Movimientos y operaciones -->
+    <string name="sin_movimientos">Todavía no hay operaciones</string>
+    <string name="sin_movimientos_ni_inversiones">Para apuntar operaciones, primero añade una inversión</string>
+    <string name="sin_movimientos_filtro">No hay operaciones de este tipo</string>
+    <string name="anadir_operacion">Añadir una operación</string>
+    <string name="nueva_operacion">Nueva operación</string>
+    <string name="editar_operacion">Editar operación</string>
+    <string name="elegir_inversion">¿De qué inversión?</string>
+    <string name="primero_una_inversion">Primero añade una inversión</string>
+    <string name="vende_de_mas">Vende más de lo que había</string>
+    <string name="cantidad_a_precio">%1$s a %2$s</string>
+    <string name="neto_x">neto %s</string>
+    <string name="retencion_x">retención %s</string>
+    <string name="a_x">a %s</string>
+    <string name="desde_x">desde %s</string>
+    <string name="fondo_borrado">fondo borrado</string>
+    <string name="tipo_operacion">Tipo de operación</string>
+    <string name="fecha">Fecha</string>
+    <string name="fondo_destino">Fondo de destino</string>
+    <string name="sin_fondos_destino">Para traspasar, primero da de alta el fondo de destino como una inversión de tipo Fondos.</string>
+    <string name="precio">Precio</string>
+    <string name="importe">Importe</string>
+    <string name="comisiones">Comisiones y gastos</string>
+    <string name="cantidad_destino">Cantidad de destino</string>
+    <string name="cambio">Cambio a euros</string>
+    <string name="retencion_origen">Retención en origen</string>
+    <string name="retencion_espana">Retención en España</string>
+    <string name="cantidad_en">Cantidad (%s)</string>
+    <string name="participaciones_salen">Participaciones que salen</string>
+    <string name="participaciones_entran">Participaciones que entran en el destino</string>
+    <string name="titulos_antes">Títulos antes</string>
+    <string name="titulos_despues">Títulos después</string>
+    <string name="comisiones_en">Comisiones y gastos (%s)</string>
+    <string name="importe_bruto_en">Importe bruto (%s)</string>
+    <string name="importe_traspasado">Valor traspasado (%s, opcional)</string>
+    <string name="importe_en">Importe (%s)</string>
+    <string name="retencion_origen_en">Retención en origen (%s)</string>
+    <string name="retencion_espana_en">Retención en España (EUR)</string>
+    <string name="coste_fiscal">Coste fiscal (con gastos)</string>
+    <string name="disponibles_ese_dia">Había ese día</string>
+    <string name="valor_transmision">Valor de transmisión</string>
+    <string name="ganancia_fifo">Ganancia o pérdida (FIFO)</string>
+    <string name="coste_pasa">Coste que pasa al destino</string>
+    <string name="tributa">Tributa</string>
+    <string name="no_traspaso">No, es un traspaso entre fondos</string>
+    <string name="titulos">Títulos</string>
+    <string name="coste_total">Coste total</string>
+    <string name="sin_cambios">Sin cambios</string>
+    <string name="bruto_euros">Bruto en euros</string>
+    <string name="neto_cobrado">Neto cobrado</string>
+    <string name="importe_euros">Importe en euros</string>
+    <string name="guardar">Guardar</string>
+    <string name="operacion_guardada">Operación guardada</string>
+    <string name="operacion_borrada">Operación borrada</string>
+    <string name="error_numero_positivo">«%s» tiene que ser un número mayor que cero</string>
+    <string name="error_numero_no_negativo">«%s» tiene que ser un número (o quedarse vacío)</string>
+    <string name="error_falta_destino">Elige el fondo de destino</string>
+    <string name="error_retenciones">Las retenciones no pueden superar el importe bruto</string>
+    <string name="error_comisiones_venta">Las comisiones no pueden superar el importe de la venta</string>
+    <string name="error_no_hay">El %1$s solo había %2$s</string>
+    <string name="error_deja_otra">Con este cambio, la %1$s del %2$s se quedaría sin participaciones suficientes</string>
+    <string name="no_se_puede_borrar">No se puede borrar</string>
+    <string name="borrar_deja_ventas">Sin esta operación, alguna venta o traspaso posterior se quedaría sin participaciones. Borra o corrige antes esas operaciones.</string>
+    <plurals name="borrar_operaciones">
+        <item quantity="one">¿Borrar esta operación?</item>
+        <item quantity="other">¿Borrar estas %d operaciones?</item>
+    </plurals>
+
+    <!-- Renta -->
+    <string name="renta_proximamente">Aquí verás, por ejercicio, las ganancias y pérdidas, los dividendos, los intereses y las aportaciones a planes. Llega en la próxima versión.</string>
+
+    <!-- Fechas -->
+    <string name="hoy">hoy</string>
+    <string name="ayer">ayer</string>
+    <string name="hace_dias">hace %d días</string>
+
+    <!-- Acerca de -->
+    <string name="licencia">Licencia</string>
+    <string name="licencia_texto">GPL-3.0</string>
+</resources>

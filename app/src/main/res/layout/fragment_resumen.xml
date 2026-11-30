@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<io.github.batutamonio.ginversiones.fragments.ResumenFragment xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/resumen_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/resumen_holder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="@dimen/activity_margin" />
+
+    </androidx.core.widget.NestedScrollView>
+
+    <org.fossify.commons.views.MyTextView
+        android:id="@+id/resumen_vacio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:alpha="0.8"
+        android:gravity="center"
+        android:paddingStart="@dimen/activity_margin"
+        android:paddingTop="@dimen/big_margin"
+        android:paddingEnd="@dimen/activity_margin"
+        android:textSize="@dimen/bigger_text_size"
+        android:textStyle="italic"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/resumen_vacio_2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/resumen_vacio"
+        android:layout_centerHorizontal="true"
+        android:background="@drawable/ripple_all_corners"
+        android:gravity="center"
+        android:padding="@dimen/activity_margin"
+        android:textSize="@dimen/bigger_text_size"
+        android:visibility="gone" />
+
+</io.github.batutamonio.ginversiones.fragments.ResumenFragment>

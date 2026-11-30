@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icono de GInversiones: tres barras que suben y una línea de tendencia con flecha, en blanco -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M35,64h8v12h-8z M49,56h8v20h-8z M63,48h8v28h-8z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4"
+        android:pathData="M34,54L48,42L57,48L72,34" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M76,30L75,43L63,31Z" />
+</vector>
